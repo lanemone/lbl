@@ -13,7 +13,6 @@
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#08080c" />
   <link rel="canonical" href="https://lbl.lanemone.org/" />
-  <link rel="icon" type="image/png" href="https://lbl.lanemone.org/favicon.png">
 
   <!-- GEO Meta Tags (Taipei Arena) -->
   <meta name="geo.region" content="TW-TPE" />
@@ -39,7 +38,6 @@
   <meta name="twitter:title" content="L'Anemone FC｜Building L'Arc-en-Ciel 築虹企劃" />
   <meta name="twitter:description" content="Building L'Arc-en-Ciel 築虹企劃為L'Arc-en-Ciel 35th L'Anniversary TOUR -BEYOND- in TAIPEI 2027/3/6、3/7 臺北小巨蛋2日應援排字線上模擬預覽。" />
   <meta name="twitter:image" content="https://lbl.lanemone.org/lbl_project.jpg" />
-
 
   <!-- AI / Search Engine Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -254,21 +252,45 @@
   <!-- 全版面背景彩虹光影舞台 -->
   <div id="prism-ambient-stage" aria-hidden="true"></div>
 
-  <!-- 精簡單列導覽列：原黃框三按鈕 + 多語切換 -->
+  <!-- 精簡導覽列：手機版多語在右上角 + 三按鈕平均並排不溢位；電腦版單列呈現 -->
   <header class="sticky top-[3px] z-40 bg-void/95 backdrop-blur-xl border-b border-white/10 no-print">
-    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 min-h-[3.5rem] sm:h-16 py-2 sm:py-0 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <span class="font-display text-base sm:text-xl font-bold tracking-[0.02em] text-white whitespace-nowrap">
-          L'Anemone FC
-        </span>
-        <span id="nav-badge" class="hidden lg:inline-block text-[11px] font-medium tracking-[0.02em] px-2.5 py-0.5 border border-white/20 text-zinc-300">
-          Building L'Arc-en-Ciel 築虹企劃
-        </span>
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 sm:py-0 sm:h-16 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-3">
+      <!-- 上列（手機版）：左側 Logo + 右上角多語下拉 -->
+      <div class="flex items-center justify-between gap-2 min-w-0 sm:shrink-0">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="font-display text-base sm:text-xl font-bold tracking-[0.02em] text-white whitespace-nowrap">
+            L'Anemone FC
+          </span>
+          <span id="nav-badge" class="hidden lg:inline-block text-[11px] font-medium tracking-[0.02em] px-2.5 py-0.5 border border-white/20 text-zinc-300">
+            Building L'Arc-en-Ciel 築虹企劃
+          </span>
+        </div>
+
+        <!-- 手機版右上角多語下拉（sm 以上隱藏，改顯示在右側按鈕群左側） -->
+        <div class="relative inline-flex items-center sm:hidden shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 text-zinc-400 pointer-events-none absolute left-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+          </svg>
+          <select
+            id="lang-select-mobile"
+            onchange="setLang(this.value)"
+            aria-label="Language"
+            class="appearance-none border border-white/20 bg-void/90 hover:border-white/40 text-zinc-200 pl-7 pr-6 py-1 text-[11px] font-bold tracking-wider transition cursor-pointer focus:outline-none focus:border-white"
+          >
+            <option value="zh" class="bg-void text-white">繁中</option>
+            <option value="ja" class="bg-void text-white">日本語</option>
+            <option value="en" class="bg-void text-white">English</option>
+          </select>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 text-zinc-400 pointer-events-none absolute right-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </div>
       </div>
 
-      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 shrink-0">
-        <!-- 多語系下拉式選單（置於 FAQ 左側） -->
-        <div class="relative inline-flex items-center">
+      <!-- 下列（手機版三欄平均並排不溢位）/ 右側（電腦版：多語下拉 + 三按鈕） -->
+      <div class="grid grid-cols-3 sm:flex sm:items-center gap-1.5 sm:gap-2 w-full sm:w-auto sm:shrink-0">
+        <!-- 電腦版多語系下拉式選單（置於 FAQ 左側） -->
+        <div class="relative hidden sm:inline-flex items-center shrink-0">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 text-zinc-400 pointer-events-none absolute left-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
           </svg>
@@ -276,7 +298,7 @@
             id="lang-select"
             onchange="setLang(this.value)"
             aria-label="Language"
-            class="appearance-none border border-white/20 bg-void/90 hover:border-white/40 text-zinc-200 pl-7 pr-6 py-1.5 text-[11px] sm:text-xs font-bold tracking-wider transition cursor-pointer focus:outline-none focus:border-white"
+            class="appearance-none border border-white/20 bg-void/90 hover:border-white/40 text-zinc-200 pl-7 pr-6 py-1.5 text-xs font-bold tracking-wider transition cursor-pointer focus:outline-none focus:border-white"
           >
             <option value="zh" class="bg-void text-white">繁中</option>
             <option value="ja" class="bg-void text-white">日本語</option>
@@ -291,7 +313,7 @@
           id="btn-guide"
           type="button"
           onclick="openGuideModal()"
-          class="inline-flex items-center justify-center border border-champagne/60 bg-champagne/10 hover:bg-champagne hover:text-void px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-bold tracking-wider text-champagne transition whitespace-nowrap active:scale-95"
+          class="inline-flex items-center justify-center text-center border border-champagne/60 bg-champagne/10 hover:bg-champagne hover:text-void px-1.5 sm:px-3 py-1.5 text-[10px] sm:text-xs font-bold tracking-tight sm:tracking-wider text-champagne transition leading-tight sm:whitespace-nowrap active:scale-95 min-w-0 truncate"
         >
           應援說明 / Q&amp;A
         </button>
@@ -299,7 +321,7 @@
           id="btn-volunteer-link"
           type="button"
           onclick="openVolunteerModal()"
-          class="inline-flex items-center justify-center border border-emerald-400/50 bg-emerald-500/10 hover:bg-emerald-400 hover:text-void px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-bold tracking-wider text-emerald-300 transition whitespace-nowrap active:scale-95"
+          class="inline-flex items-center justify-center text-center border border-emerald-400/50 bg-emerald-500/10 hover:bg-emerald-400 hover:text-void px-1.5 sm:px-3 py-1.5 text-[10px] sm:text-xs font-bold tracking-tight sm:tracking-wider text-emerald-300 transition leading-tight sm:whitespace-nowrap active:scale-95 min-w-0 truncate"
         >
           志工招募
         </button>
@@ -308,7 +330,7 @@
           href="https://ticket.lanemone.org/"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center border border-white/25 bg-void/80 hover:border-white hover:bg-white hover:text-void px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-bold tracking-wider text-zinc-200 transition whitespace-nowrap active:scale-95"
+          class="inline-flex items-center justify-center text-center border border-white/25 bg-void/80 hover:border-white hover:bg-white hover:text-void px-1.5 sm:px-3 py-1.5 text-[10px] sm:text-xs font-bold tracking-tight sm:tracking-wider text-zinc-200 transition leading-tight sm:whitespace-nowrap active:scale-95 min-w-0 truncate"
         >
           票務互助板 ↗
         </a>
@@ -1165,6 +1187,10 @@
       const langSelect = document.getElementById('lang-select');
       if (langSelect && langSelect.value !== state.lang) {
         langSelect.value = state.lang;
+      }
+      const langSelectMobile = document.getElementById('lang-select-mobile');
+      if (langSelectMobile && langSelectMobile.value !== state.lang) {
+        langSelectMobile.value = state.lang;
       }
     }
 
