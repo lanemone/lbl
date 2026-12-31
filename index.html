@@ -270,9 +270,9 @@
       <!-- 上列（手機版）：左側 Logo + 右上角多語下拉 -->
       <div class="flex items-center justify-between gap-2 min-w-0 sm:shrink-0">
         <div class="flex items-center gap-2.5 min-w-0">
-          <span class="font-display text-base sm:text-xl font-bold tracking-[0.02em] text-white whitespace-nowrap">
+          <a href="https://www.facebook.com/LAnemoneFC" target="_blank" rel="noopener noreferrer" class="font-display text-base sm:text-xl font-bold tracking-[0.02em] text-white whitespace-nowrap">
             L'Anemone FC
-          </span>
+          </a>
           <span id="nav-badge" class="hidden lg:inline-block text-[11px] font-medium tracking-[0.02em] px-2.5 py-0.5 border border-white/20 text-zinc-300">
             Building L'Arc-en-Ciel 築虹企劃
           </span>
@@ -361,9 +361,15 @@
           <span class="text-emerald-400">●</span>
           <span>L'Arc-en-Ciel 35th L'Anniversary TOUR -BEYOND- in TAIPEI</span>
         </div>
-        <h1 class="font-display text-xl sm:text-2xl md:text-3xl font-bold tracking-[0.01em] text-white leading-snug">
+        <h1 class="font-display text-xl sm:text-2xl md:text-3xl font-bold tracking-[0.01em] text-white leading-snug flex flex-wrap items-center gap-2 sm:gap-3">
           <span id="hero-title">Building L'Arc-en-Ciel in TAIPEI ARENA 築虹企劃</span>
-          <span id="hero-subtitle" class="block text-zinc-300 font-sans font-semibold text-sm sm:text-base mt-1">
+          <span
+            id="hero-status-badge"
+            class="inline-flex items-center px-2.5 py-0.5 text-[11px] sm:text-xs font-sans font-bold tracking-wider border border-champagne/70 bg-champagne/10 text-champagne align-middle whitespace-nowrap"
+          >
+            籌備中・志工募集中
+          </span>
+          <span id="hero-subtitle" class="w-full block text-zinc-300 font-sans font-semibold text-sm sm:text-base mt-0.5">
             2027/3/6、3/7 應援區域：台北小巨蛋 2樓 紅2E ～ 紫2E（共 7 大區塊／全區合計約 2,312 席）
           </span>
         </h1>
@@ -592,6 +598,7 @@
         btnVolunteer: '志工招募',
         btnTb: '票務互助板 ↗',
         heroTitle: "Building L'Arc-en-Ciel in TAIPEI ARENA 築虹企劃",
+        statusBadge: '籌備中・志工募集中',
         heroSubtitle: '2027/3/6、3/7 應援區域：台北小巨蛋 2樓 紅2E ～ 紫2E（共 7 大區塊／全區合計約 2,312 席）',
         day1: 'DAY 1：TWN ❤ L35 排字',
         day2: 'DAY 2：發光七色彩虹（搭配手機燈）',
@@ -636,14 +643,14 @@
             <div class="border border-white/10 bg-void/60 p-3 space-y-2.5">
               <div class="flex items-start gap-2">
                 <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span>
-                <div><strong class="text-white">場內分區志工（2–4 名）</strong><br><span class="text-zinc-400">負責 2 樓紅2E～紫2E 各區座位卡確認與補發協助。</span></div>
+                <div><strong class="text-white">場內分區志工（2–4 名）</strong><br><span class="text-zinc-400">優先招募 2 樓紅2E～紫2E 區或 2 樓 歌迷，負責座位卡確認與補發協助。</span></div>
               </div>
               <div class="flex items-start gap-2">
                 <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne"></span>
-                <div><strong class="text-white">場外發放人員（數名）</strong><br><span class="text-zinc-400">於開場前協助分裝、發放應援紙卡與指引說明。</span></div>
+                <div><strong class="text-white">場外發放人員（數名）</strong><br><span class="text-zinc-400">不限區，於開場前協助分裝、發放應援紙卡與指引說明。</span></div>
               </div>
             </div>
-            <p class="text-zinc-400 text-xs leading-relaxed">意者請直接私訊 L'Anemone FC 粉絲專頁報名，並註明：<br>① 可配合場次（DAY 1 / DAY 2）與時段<br>② 您的票區（如為場內志工，方便安排鄰近區域）<br>③ 方便聯繫的 LINE ID（確認後將由站長加您入志工群組）</p>
+            <p class="text-zinc-400 text-xs leading-relaxed">意者請直接私訊 L'Anemone FC 粉絲專頁報名，並註明：<br>① 可配合場次（DAY 1 / DAY 2）與時段<br>② 您的票區（場內志工優先為 2 樓紅2E～紫2E 或 2 樓座位）<br>③ 方便聯繫的 LINE ID（確認後將由站長加您入志工群組）</p>
             <a href="https://www.facebook.com/LAnemoneFC" target="_blank" rel="noopener noreferrer"
               class="mt-2 inline-flex w-full items-center justify-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-void font-bold py-2.5 px-4 text-xs sm:text-sm tracking-wider transition active:scale-95">
               前往私訊 L'Anemone FC 粉專報名 ↗
@@ -682,7 +689,7 @@
               </div>
             </div>
           </div>
-          <div class="text-center text-xs text-zinc-500 pt-2 border-t border-white/10">
+          <div class="text-center text-xs font-bold text-rose-400 pt-2 border-t border-white/10">
             最新集合時間與舉牌曲目公告，請持續關注 L'Anemone FC 社團與粉專動態。
           </div>
         `,
@@ -721,6 +728,7 @@
         btnVolunteer: 'Volunteers',
         btnTb: 'Ticket Exchange ↗',
         heroTitle: "Building L'Arc-en-Ciel in TAIPEI ARENA",
+        statusBadge: 'In Planning・Recruiting Volunteers',
         heroSubtitle: 'Mar 6–7, 2027｜2F Red 2E – Purple 2E (7 Sections / ~2,312 Seats)',
         day1: 'DAY 1: TWN ❤ L35 Card Display',
         day2: 'DAY 2: Rainbow Glow (Phone Lights)',
@@ -765,14 +773,14 @@
             <div class="border border-white/10 bg-void/60 p-3 space-y-2.5">
               <div class="flex items-start gap-2">
                 <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span>
-                <div><strong class="text-white">Inside Section Volunteers (2–4)</strong><br><span class="text-zinc-400">Help check and replace cards in 2F Red 2E–Purple 2E.</span></div>
+                <div><strong class="text-white">Inside Volunteers (2–4)</strong><br><span class="text-zinc-400">Prioritizing 2F Red 2E–Purple 2E or 2F fans to check and replace cards.</span></div>
               </div>
               <div class="flex items-start gap-2">
                 <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne"></span>
-                <div><strong class="text-white">Outside Distribution Crew (a few)</strong><br><span class="text-zinc-400">Assist with sorting, handing out cards, and brief guidance before the show.</span></div>
+                <div><strong class="text-white">Outside Volunteers (a few)</strong><br><span class="text-zinc-400">Any section, assisting with sorting, handing out cards, and brief guidance before the show.</span></div>
               </div>
             </div>
-            <p class="text-zinc-400 text-xs leading-relaxed">Please send a DM to the L'Anemone FC Facebook page with:<br>① Available date (DAY 1 / DAY 2) &amp; time<br>② Your ticket section (if volunteering inside)<br>③ Your LINE ID (we will add you to the volunteer group after confirmation)</p>
+            <p class="text-zinc-400 text-xs leading-relaxed">Please send a DM to the L'Anemone FC Facebook page with:<br>① Available date (DAY 1 / DAY 2) &amp; time<br>② Your ticket section (2F Red 2E–Purple 2E or 2F preferred for inside volunteers)<br>③ Your LINE ID (we will add you to the volunteer group after confirmation)</p>
             <a href="https://www.facebook.com/LAnemoneFC" target="_blank" rel="noopener noreferrer"
               class="mt-2 inline-flex w-full items-center justify-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-void font-bold py-2.5 px-4 text-xs sm:text-sm tracking-wider transition active:scale-95">
               DM L'Anemone FC on Facebook ↗
@@ -811,7 +819,7 @@
               </div>
             </div>
           </div>
-          <div class="text-center text-xs text-zinc-500 pt-2 border-t border-white/10">
+          <div class="text-center text-xs font-bold text-rose-400 pt-2 border-t border-white/10">
             Follow L'Anemone FC on Facebook for the latest meetup time and cue song announcements.
           </div>
         `,
@@ -850,6 +858,7 @@
         btnVolunteer: 'ボランティア募集',
         btnTb: 'チケット譲受・譲渡 ↗',
         heroTitle: "Building L'Arc-en-Ciel in TAIPEI ARENA 築虹企画",
+        statusBadge: '準備中・ボランティア募集中',
         heroSubtitle: '2027/3/6・3/7 対象エリア：台北アリーナ 2F 紅2E ～ 紫2E（全7ブロック／計約2,312席）',
         day1: 'DAY 1：TWN ❤ L35 人文字企画',
         day2: 'DAY 2：虹色ライト演出（スマホライト）',
@@ -894,14 +903,14 @@
             <div class="border border-white/10 bg-void/60 p-3 space-y-2.5">
               <div class="flex items-start gap-2">
                 <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span>
-                <div><strong class="text-white">場内エリアスタッフ（2〜4名）</strong><br><span class="text-zinc-400">2階 紅2E〜紫2E の座席カード確認・予備配布のサポート。</span></div>
+                <div><strong class="text-white">場内スタッフ（2〜4名）</strong><br><span class="text-zinc-400">2階 紅2E〜紫2E または 2階 のチケットをお持ちのファンを優先募集し、座席カード確認・予備配布をサポート。</span></div>
               </div>
               <div class="flex items-start gap-2">
                 <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne"></span>
-                <div><strong class="text-white">場外配布スタッフ（数名）</strong><br><span class="text-zinc-400">開演前のカード仕分け・配布および簡単なご案内。</span></div>
+                <div><strong class="text-white">場外スタッフ（数名）</strong><br><span class="text-zinc-400">エリア不問。開演前のカード仕分け・配布および簡単なご案内。</span></div>
               </div>
             </div>
-            <p class="text-zinc-400 text-xs leading-relaxed">参加をご希望の方は L'Anemone FC 公式Facebookページのメッセージより、以下をお知らせください：<br>① 参加可能な日程（DAY 1 / DAY 2）と時間帯<br>② ご自身の座席エリア（場内スタッフ希望の方）<br>③ 連絡用の LINE ID（確認後、スタッフ用グループへご招待します）</p>
+            <p class="text-zinc-400 text-xs leading-relaxed">参加をご希望の方は L'Anemone FC 公式Facebookページのメッセージより、以下をお知らせください：<br>① 参加可能な日程（DAY 1 / DAY 2）と時間帯<br>② ご自身の座席エリア（場内スタッフは 2階 紅2E〜紫2E または 2階 優先）<br>③ 連絡用の LINE ID（確認後、スタッフ用グループへご招待します）</p>
             <a href="https://www.facebook.com/LAnemoneFC" target="_blank" rel="noopener noreferrer"
               class="mt-2 inline-flex w-full items-center justify-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-void font-bold py-2.5 px-4 text-xs sm:text-sm tracking-wider transition active:scale-95">
               L'Anemone FC へDMで申し込む ↗
@@ -940,7 +949,7 @@
               </div>
             </div>
           </div>
-          <div class="text-center text-xs text-zinc-500 pt-2 border-t border-white/10">
+          <div class="text-center text-xs font-bold text-rose-400 pt-2 border-t border-white/10">
             集合時間や実施曲などの最新情報は L'Anemone FC にて随時お知らせします。
           </div>
         `,
@@ -1174,6 +1183,7 @@
       document.getElementById('btn-volunteer-link').textContent = t.btnVolunteer;
       document.getElementById('btn-tb-link').textContent = t.btnTb;
       document.getElementById('hero-title').textContent = t.heroTitle;
+      document.getElementById('hero-status-badge').textContent = t.statusBadge;
       document.getElementById('hero-subtitle').textContent = t.heroSubtitle;
       document.getElementById('label-day1').textContent = t.day1;
       document.getElementById('label-day2').textContent = t.day2;
